@@ -1,0 +1,9 @@
+media/
+tmp/
+__pycache__/
+*.pyc
+*.lwi
+*.mkv
+*.torrent
+.env
+*.env
